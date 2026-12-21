@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.23.0",
-    "generatedAt": "2026-12-21T03:35:13.277676551Z",
+    "version": "1.24.0",
+    "generatedAt": "2026-12-21T03:35:50.115573123Z",
     "templateType": "trip_e",
     "propertyId": "01a239f4-8edc-7f77-a0cf-d6de09937e6e",
     "homepageId": "01a2966a-e29c-7f64-aef5-c5fa2447c92a"
@@ -2432,8 +2432,8 @@
                     "blockId": null
                   },
                   {
-                    "id": "01a29681-4518-72d9-80a0-1de8f120d394",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/index_essence/1797821383617-5zn18q2m73.jpg",
+                    "id": "01a296ab-72d5-7d04-b194-081951ce3085",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/index_essence/1797824147872-vrojzw4pgt.jpg",
                     "sortOrder": 2,
                     "description": "햇살 아래 펼쳐지는 즐거움",
                     "isSelected": true,
