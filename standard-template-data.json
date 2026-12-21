@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.6.0",
-    "generatedAt": "2026-12-21T02:44:17.290031107Z",
+    "version": "1.7.0",
+    "generatedAt": "2026-12-21T02:46:39.095527415Z",
     "templateType": "trip_e",
     "propertyId": "01a239f4-8edc-7f77-a0cf-d6de09937e6e",
     "homepageId": "01a2966a-e29c-7f64-aef5-c5fa2447c92a"
@@ -2240,8 +2240,8 @@
       {
         "logo": [
           {
-            "id": "01a2967a-a6e9-7828-88bc-861d294a9a13",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/logo/1797820949932-uf50fuyptx.png",
+            "id": "01a2967e-69a8-7527-9250-f9bfedb253b4",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/logo/1797821196446-j17oycfktg.png",
             "sortOrder": 0,
             "description": "",
             "isSelected": true,
@@ -2423,9 +2423,17 @@
                     "blockId": null
                   },
                   {
-                    "id": "01a2967c-41da-7161-b01a-bdab08eba4cc",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/index_essence/1797821055117-ambzcb16jk.jpg",
+                    "id": "01a2967e-6991-7352-99df-b26b2238d77a",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/index_essence/1797821196446-er6rir3gek.jpg",
                     "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2967e-69dd-7f0f-9298-5e6ea441c805",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/index_essence/1797821196483-e0zu216a6o.jpg",
+                    "sortOrder": 3,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
