@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-12-21T02:25:29.968417876Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-21T02:26:06.235170080Z",
     "templateType": "trip_e",
     "propertyId": "01a239f4-8edc-7f77-a0cf-d6de09937e6e",
     "homepageId": "01a2966a-e29c-7f64-aef5-c5fa2447c92a"
@@ -2395,7 +2395,125 @@
       },
       "property": {
         "name": "경주 휴림 풀빌라 펜션",
-        "images": [ ],
+        "images": [
+          {
+            "id": "01a2966b-9c59-70a3-b0cf-871ea4f42276",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_thumbnail/1797819964190-c92qe1ld26.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_thumbnail"
+          },
+          {
+            "id": "01a2966b-9c99-790b-88e2-d83fa86bfd94",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964161-knzb3d69u7.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a2966b-9cb5-7c56-af3d-bbbff1a088c0",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964168-be04qbcqci.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a2966b-9cf0-7b4d-8ec1-62b5b983f032",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964174-m4t657qz15.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a2966b-9c92-7cba-a565-d2a4fea5bb42",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964194-uqqo7hh58g.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a2966b-9c9a-7c9f-8090-6549ba9baa52",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964190-5ol4ujk2tj.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a2966b-9c98-7be0-ae2f-156632e5f9c7",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964190-ozswoi6ibo.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a2966b-9d55-7fa8-8d99-475a3565f461",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964212-i5sjmtb4qe.jpg",
+            "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a2966b-9c69-73e3-aaf6-97dfd7a674c1",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964173-f9bqvxntte.jpg",
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a2966b-9d5c-7d2d-b343-2ee5c41f6104",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964212-suzurolh5x.jpg",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a2966b-9c55-707c-91a1-686a7dda5537",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964175-mgen88v3ha.jpg",
+            "sortOrder": 9,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a2966b-9c92-7fab-94e2-3c29a46292ce",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964173-182geovsht.jpg",
+            "sortOrder": 10,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a2966b-9dd7-76e6-9dc2-f6a3aeb15eaa",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/property_exterior/1797819964212-w3o9yeq7uj.jpg",
+            "sortOrder": 11,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          }
+        ],
         "nameEn": "Gyeongju Hurim PoolVilla Pension"
       },
       "roomtypes": [
