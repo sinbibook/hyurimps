@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.12.0",
-    "generatedAt": "2026-12-21T03:02:38.959314343Z",
+    "version": "1.13.0",
+    "generatedAt": "2026-12-21T03:03:21.393136398Z",
     "templateType": "trip_e",
     "propertyId": "01a239f4-8edc-7f77-a0cf-d6de09937e6e",
     "homepageId": "01a2966a-e29c-7f64-aef5-c5fa2447c92a"
@@ -2419,7 +2419,7 @@
                     "id": "01a2967c-4288-72af-8131-6d9ff6ee27d0",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/index_essence/1797821055113-zkw0xdzir9.jpg",
                     "sortOrder": 0,
-                    "description": "",
+                    "description": "우리만의 물빛 가득한 시간",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -2427,7 +2427,7 @@
                     "id": "01a2967c-4253-772e-8d89-0a7f95394966",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/index_essence/1797821055115-cird42g2wv.jpg",
                     "sortOrder": 1,
-                    "description": "",
+                    "description": "함께 나누는 저녁의 온기",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -2435,7 +2435,7 @@
                     "id": "01a29681-4518-72d9-80a0-1de8f120d394",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/index_essence/1797821383617-5zn18q2m73.jpg",
                     "sortOrder": 2,
-                    "description": "",
+                    "description": "햇살 아래 펼쳐지는 즐거움",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -2443,7 +2443,7 @@
                     "id": "01a29681-4513-753c-a7cd-c7948b729183",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2966a-e29c-7f64-aef5-c5fa2447c92a/index_essence/1797821383608-xgm0dmyrdb.jpg",
                     "sortOrder": 3,
-                    "description": "",
+                    "description": "자연을 품은 여유로운 하루",
                     "isSelected": true,
                     "blockId": null
                   }
