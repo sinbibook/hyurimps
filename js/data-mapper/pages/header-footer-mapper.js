@@ -196,9 +196,11 @@
     document.querySelectorAll('[data-booking-link]').forEach(function (el) {
       if (bookingUrl && bookingUrl !== '#!') {
         el.href = 'javascript:void(0)';
-        el.addEventListener('click', function () {
+        // addEventListener 로 쌓지 않고 덮어쓴다. 배포본도 headerFooterLoaded 와 preview-handler 가
+        // 각각 매핑해 두 번 도는데, 쌓이면 예약창이 두 개 열린다
+        el.onclick = function () {
           window.open(bookingUrl, '_blank');
-        });
+        };
       }
     });
   };
